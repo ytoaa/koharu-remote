@@ -1,6 +1,6 @@
 {
   "repository": "koharu-rs/koharu",
-  "version": "0.83.5",
-  "commit": "52bb4f55e2266f72c1523562a583c827ec191ceb",
+  "version": "0.116.2",
+  "commit": "0b246075c1613a35fd4cbaa5eb7fbe247f0d56c5",
   "patch_version": "0.9.0"
 }
